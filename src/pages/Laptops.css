@@ -1,0 +1,131 @@
+/* src/pages/Laptops.css */
+
+.laptops-page {
+  padding: 1.5rem;
+}
+
+.laptops-heading {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.laptops-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.laptops-card {
+ background-color: #fff;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  padding: 1rem;
+  margin-left: 200px;
+  height: 250px;
+  width: 1000px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.laptops-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 
+    0 20px 40px rgba(59, 130, 246, 0.2),
+    0 12px 24px rgba(139, 92, 246, 0.15),
+    0 6px 12px rgba(236, 72, 153, 0.1);
+}
+
+@media (min-width: 768px) {
+  .laptops-card {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.laptops-image-wrapper {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.laptops-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  display: block;
+}
+
+.laptops-details {
+  flex: 1;
+  padding-left: 1rem;
+}
+
+.laptops-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.laptops-description {
+  color: #4b5563;
+  margin: 0.5rem 0;
+}
+
+.laptops-price {
+  color: #2563eb;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.laptops-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 30px;
+  color: white;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.cart-btn {
+  background-color: #2563eb;
+}
+
+.cart-btn:hover {
+  background-color: #f4f4f4;
+  box-shadow: #1e40af 5px 5px 10px;
+  color: #1e40af;
+  border: solid 1px #1e40af;
+}
+
+.compare-btn {
+  background-color: #f59e0b;
+}
+
+.compare-btn:hover {
+  background-color: #ffffff;
+  color: #f59e0b;
+  box-shadow: #ffa200 5px 5px 10px;
+  border: solid 1px #f59e0b;
+}
+
+.view-btn {
+  background-color: #374151;
+}
+
+.view-btn:hover {
+  background-color: #ffffff;
+  color: #1f2937;
+  box-shadow: #1f2937 5px 5px 10px;
+  border: solid 1px #1f2937;
+}

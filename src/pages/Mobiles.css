@@ -1,0 +1,146 @@
+/* src/pages/Mobiles.css */
+
+.mobiles-page {
+  padding: 1.5rem;
+}
+
+.mobiles-heading {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.mobiles-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.mobiles-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  padding: 1rem;
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+  height: 300px;
+  width: 1000px;
+  margin-left: 200px;
+}
+
+.mobiles-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 
+    0 20px 40px rgb(24, 106, 237),
+    0 12px 24px rgba(73, 6, 230, 0.782),
+    0 6px 12px rgba(235, 18, 126, 0.753);
+}
+
+@media (min-width: 768px) {
+  .mobiles-card {
+    flex-direction: row;
+    align-items: center;
+    margin-left: 200px;
+  }
+}
+
+.mobiles-image-wrapper {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f9fafb; /* optional: light background */
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+}
+
+.mobiles-image {
+  max-width: 100%;
+  max-height: 200px;
+  width: auto;
+  height: 250px;
+  object-fit: contain;
+  border-radius: 0.5rem;
+}
+
+.mobiles-details {
+  flex: 1;
+}
+
+.mobiles-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.mobiles-description {
+  color: #4b5563;
+  margin: 0.5rem 0;
+}
+
+.mobiles-price {
+  color: #2563eb;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.mobiles-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  color: white;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.cart-btn {
+  background-color: #2563eb;
+  border-radius: 15px;
+}
+
+.cart-btn:hover {
+  background-color: #f4f4f4;
+  border-radius: 30px;
+  box-shadow: #1e40af 5px 5px 10px;
+  color: #1e40af;
+  border: solid 1px #1e40af;
+  transition: all 0.3s ease;
+}
+
+.compare-btn {
+  background-color: #f59e0b;
+  border-radius: 30px;
+}
+
+.compare-btn:hover {
+  background-color: #ffffff;
+  color: #f59e0b;
+  border-radius: 30px;
+  box-shadow: #ffa200 5px 5px 10px;
+  border: solid 1px #f59e0b;
+}
+
+.view-btn {
+  background-color: #374151;
+  border-radius: 30px;
+}
+
+.view-btn:hover {
+  background-color: #ffffff;
+  color: #1f2937;
+  box-shadow: #1f2937 5px 5px 10px;
+  border-radius: 30px;
+  border: solid 1px #1f2937;
+}

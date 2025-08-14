@@ -1,0 +1,207 @@
+{
+  "products": [
+    {
+      "id": 101,
+      "name": "MacBook UltraBook Pro",
+      "description": "Lightweight and powerful with a 13-inch retina display for professionals on the go.",
+      "price": 1299.99,
+      "category": "Laptops",
+      "imageUrl": "https://macstation.co.in/wp-content/uploads/2024/11/6-1.png"
+    },
+    {
+      "id": 102,
+      "name": "HP pavilion",
+      "description": "Dominate the competition with a high-refresh-rate screen and top-tier graphics.",
+      "price": 1799.99,
+      "category": "Laptops",
+      "imageUrl": "https://in-media.apjonlinecdn.com/catalog/product/cache/b3b166914d87ce343d4dc5ec5117b502/c/0/c08114745_1_2.png"
+    },
+    {
+      "id": 103,
+      "name": "ASUS Vivobook 15 X1504VA-NJ540WS",
+      "description": "Simple, fast, and secure. Perfect for Browse, streaming, and everyday tasks.",
+      "price": 349.99,
+      "category": "Laptops",
+      "imageUrl": "https://in.store.asus.com/media/catalog/product/x/1/x1504va_cool_silver_nonfngrprnt_bcklt_kbd_1__1.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=800&width=800&canvas=800:800"
+    },
+    {
+      "id": 104,
+      "name": "Lenovo ThinkBook 15",
+      "description": "The flexibility of a tablet and the power of a laptop, all in one sleek device.",
+      "price": 999.99,
+      "category": "Laptops",
+      "imageUrl": "https://m.media-amazon.com/images/I/51KNLoAG9GL._SL1024_.jpg"
+    },
+    {
+      "id": 201,
+      "name": "LG",
+      "description": "A stunning 55-inch TV with vibrant colors and HDR support.",
+      "price": 499.99,
+      "category": "Television",
+      "imageUrl": "https://www.lg.com/content/dam/channel/wcms/in/images/tvs/oled42c3psa_atr_eail_in_c/gallery/OLED42C3PSA-DZ-02.jpg"
+    },
+    {
+      "id": 202,
+      "name": "Sumsang TV",
+      "description": "Experience true blacks and ultra-low latency for immersive gaming.",
+      "price": 899.99,
+      "category": "Television",
+      "imageUrl": "https://images.samsung.com/is/image/samsung/assets/in/tvs/2024-tvs-pcd-f02-line-up-02-mo-17-oct-2024.jpg?$720_N_JPG$"
+    },
+    {
+      "id": 203,
+      "name": "Xiaomi HD Ready LED Smart TV A Series 2024 ",
+      "description": "Perfect for kitchens or bedrooms, this 32-inch TV delivers a crisp picture.",
+      "price": 179.99,
+      "category": "Television",
+      "imageUrl": "https://kirtisales.in/wp-content/uploads/2022/09/XIAOMI-TV-4C-CM-43-36.jpg"
+    },
+    {
+      "id": 204,
+      "name": "Sony Bravia 3 4K Ultra HD Smart LED Google TV, S30 (65 inch)",
+      "description": "The future of television with breathtaking 8K resolution and quantum dot color.",
+      "price": 1999.99,
+      "category": "Television",
+      "imageUrl": "https://rukminim2.flixcart.com/image/704/844/xif0q/television/a/s/p/-original-imah44czvpacgsff.jpeg?q=90&crop=false"
+    },
+    {
+      "id": 302,
+      "name": "Google pixel ",
+      "description": "The brilliant smarts of Google in a budget-friendly, powerful package.",
+      "price": 449.99,
+      "category": "Mobiles",
+      "imageUrl": "https://m.media-amazon.com/images/I/51xiDpq5ODL._SL1000_.jpg"
+    },
+    {
+      "id": 303,
+      "name": "Onepluse Nord",
+      "description": "Blazing fast performance, smooth scrolling, and super-fast charging for less.",
+      "price": 299.99,
+      "category": "Mobiles",
+      "imageUrl": "https://oasis.opstatics.com/content/dam/oasis/page/2023/global/product/vitamin/vitamin-spec-green.png"
+    },
+        {
+      "id": 304,
+      "name": "Realme 15",
+      "description": "The brilliant smarts of Google in a budget-friendly, powerful package.",
+      "price": 449.99,
+      "category": "Mobiles",
+      "imageUrl": "https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/313023_0_tx1zli.png"
+    },
+        {
+      "id": 305,
+      "name": "Sumsang S23 ultra",
+      "description": "The brilliant smarts of Google in a budget-friendly, powerful package.",
+      "price": 449.99,
+      "category": "Mobiles",
+      "imageUrl": "data:image/jpeg;base64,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"
+    },
+    {
+      "id": 401,
+      "name": "Boat Earbuds 800",
+      "description": "Active Noise Cancellation for immersive sound and a customizable fit.",
+      "price": 249.00,
+      "category": "Earphones",
+      "imageUrl": "https://www.boat-lifestyle.com/cdn/shop/files/Artboard3_1c946e4e-596f-43f8-aa67-24efa1b9b382_800x.png?v=1715691844"
+    },
+    {
+      "id": 402,
+      "name": "Dizo Earbuds",
+      "description": "High-fidelity audio with industry-leading noise cancellation for the true audiophile.",
+      "price": 349.95,
+      "category": "Earphones",
+      "imageUrl": "https://m.media-amazon.com/images/I/61jKeg2AixL._SL1500_.jpg"
+    },
+    {
+      "id": 403,
+      "name": "Noise Earbuds",
+      "description": "Sweat and water-resistant for your toughest workouts, with a secure fit.",
+      "price": 129.00,
+      "category": "Earphones",
+      "imageUrl": "https://www.gonoise.com/cdn/shop/files/4.620.png?v=1750266842"
+    },
+    {
+      "id": 501,
+      "name": "Mechanical Keyboard",
+      "description": "RGB backlit mechanical keyboard with satisfyingly tactile switches for gaming.",
+      "price": 159.99,
+      "category": "Computer Appliances",
+      "imageUrl": "https://via.placeholder.com/400x300?text=Mechanical+Keyboard"
+    },
+    {
+      "id": 502,
+      "name": "Wireless Ergonomic Mouse",
+      "description": "Designed for all-day comfort and precision tracking with customizable buttons.",
+      "price": 79.99,
+      "category": "Computer Appliances",
+      "imageUrl": "https://via.placeholder.com/400x300?text=Ergonomic+Mouse"
+    },
+    {
+      "id": 503,
+      "name": "4K Webcam",
+      "description": "Crystal clear video for professional streaming, recording, and video calls.",
+      "price": 199.99,
+      "category": "Computer Appliances",
+      "imageUrl": "https://via.placeholder.com/400x300?text=4K+Webcam"
+    },
+    {
+      "id": 504,
+      "name": "32-inch Curved Monitor",
+      "description": "Immersive viewing experience with a 1500R curved display and vibrant colors.",
+      "price": 449.99,
+      "category": "Computer Appliances",
+      "imageUrl": "https://via.placeholder.com/400x300?text=Curved+Monitor"
+    },
+    {
+    "id": 1,
+    "name": "Boult Newly Launched Crown R Pro Smart Watch",
+    "description": "Smartwatch with heart rate monitor and GPS",
+    "price": 199.99,
+    "imageUrl": "https://m.media-amazon.com/images/I/61WnbSt8NvL._SL1080_.jpg",
+    "category": "Watches"
+  },
+  {
+    "id": 2,
+    "name": "boAt Wave Sigma 3",
+    "description": "Apple smartwatch with fitness tracking",
+    "price": 279.99,
+    "imageUrl": "https://www.boat-lifestyle.com/cdn/shop/files/WaveSigma3_FIs_SapphireBreeze01_800x.png?v=1715601060",
+    "category": "Watches"
+  },
+  {
+    "id": 3,
+    "name": "Fastrack Revoltt ",
+    "description": "Fitness & health tracking smartwatch",
+    "price": 249.99,
+    "imageUrl": "https://www.fastrack.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw40678492/images/Fastrack/Catalog/38088PP02K_1.jpg?sw=600&sh=600",
+    "category": "Watches"
+  },
+  {
+    "id": 4,
+    "name": "boAt Enigma Radiant",
+    "description": "Budget smartwatch with step tracking",
+    "price": 49.99,
+    "imageUrl": "https://www.boat-lifestyle.com/cdn/shop/files/1_91212af2-d64d-4d9a-a704-0af10c725082_1080x.jpg?v=1727235249",
+    "category": "Watches"
+  },
+  {
+    "id": 5,
+    "name": "boAt Xtend Smartwatch",
+    "description": "Alexa built-in, 1.69 inch HD display",
+    "price": 59.99,
+    "imageUrl": "https://m.media-amazon.com/images/I/61IMRs+o0iL._SY450_.jpg",
+    "category": "Watches"
+  }
+  ]
+,
+  "cart": [
+        {
+      "id": 201,
+      "name": "LG",
+      "description": "A stunning 55-inch TV with vibrant colors and HDR support.",
+      "price": 499.99,
+      "category": "Television",
+      "imageUrl": "https://www.lg.com/content/dam/channel/wcms/in/images/tvs/oled42c3psa_atr_eail_in_c/gallery/OLED42C3PSA-DZ-02.jpg"
+    }
+  ]
+}

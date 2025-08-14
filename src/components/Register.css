@@ -1,0 +1,100 @@
+/* Register.css - Uses same styles as Login.css with additional styles */
+
+/* Import Login styles */
+@import './Login.css';
+
+/* Additional styles for Register component */
+
+/* Textarea styling */
+.form-input[rows] {
+  resize: vertical;
+  min-height: 80px;
+  font-family: inherit;
+}
+
+/* Terms link styling */
+.terms-link {
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.terms-link:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* Password strength indicator */
+.password-strength {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+}
+
+.strength-bar {
+  height: 4px;
+  background: #e2e8f0;
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: 0.25rem;
+}
+
+.strength-fill {
+  height: 100%;
+  transition: all 0.3s ease;
+}
+
+.strength-weak {
+  background: #ef4444;
+  width: 25%;
+}
+
+.strength-medium {
+  background: #f59e0b;
+  width: 50%;
+}
+
+.strength-strong {
+  background: #10b981;
+  width: 75%;
+}
+
+.strength-very-strong {
+  background: #059669;
+  width: 100%;
+}
+
+/* Form validation icons */
+.form-group {
+  position: relative;
+}
+
+.validation-icon {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #10b981;
+  font-size: 1.2rem;
+}
+
+.validation-icon.error {
+  color: #ef4444;
+}
+
+/* Responsive adjustments for register form */
+@media (max-width: 768px) {
+  .auth-card {
+    max-width: 500px;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 1.5rem 1rem;
+  }
+  
+  .form-input[rows] {
+    min-height: 60px;
+  }
+}

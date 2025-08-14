@@ -1,0 +1,212 @@
+/* ======================= */
+/* 🌐 Global Styles */
+/* ======================= */
+.earphones-page {
+  padding: 1.5rem;
+  animation: fadeIn 1s ease-in;
+  background-color: #f9fafb;
+  color: #1f2937;
+}
+
+/* ======================= */
+/* 🧷 Heading */
+/* ======================= */
+.earphones-heading {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  animation: slideDown 0.6s ease-out;
+}
+
+/* ======================= */
+/* 🎧 Card Styles */
+/* ======================= */
+.earphones-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.earphones-card {
+  background-color: #ffffff;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 1rem;
+  margin: 0 auto;
+  width: 90%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: cardFadeUp 0.8s ease forwards;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Hover Zoom */
+.earphones-card:hover {
+  transform: scale(1.02) translateY(-5px);
+  box-shadow: 
+    0 20px 40px rgba(59, 130, 246, 0.2),
+    0 12px 24px rgba(139, 92, 246, 0.15),
+    0 6px 12px rgba(236, 72, 153, 0.1);
+}
+
+/* Responsive row layout */
+@media (min-width: 768px) {
+  .earphones-card {
+    flex-direction: row;
+  }
+}
+
+/* ======================= */
+/* 🎯 Image */
+/* ======================= */
+.earphones-image {
+  width: 100%;
+  max-width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  transition: transform 0.5s ease;
+}
+
+.earphones-card:hover .earphones-image {
+  transform: rotate(-1deg) scale(1.05);
+}
+
+/* ======================= */
+/* 📄 Details */
+/* ======================= */
+.earphones-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.earphones-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.earphones-description {
+  color: #4b5563;
+  margin-top: 0.5rem;
+  transition: color 0.3s ease;
+}
+
+.earphones-price {
+  color: #2563eb;
+  font-weight: bold;
+  margin-top: 0.75rem;
+}
+
+/* ======================= */
+/* 🔘 Buttons */
+/* ======================= */
+.earphones-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+/* Button Base */
+.btn {
+  padding: 0.5rem 1.25rem;
+  border-radius: 30px;
+  color: white;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Glowing swipe effect */
+.btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 200%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.15);
+  transform: skewX(-20deg);
+  transition: left 0.5s ease;
+}
+
+.btn:hover::after {
+  left: 100%;
+}
+
+/* 🎒 Cart Button */
+.cart-btn {
+  background-color: #2563eb;
+}
+.cart-btn:hover {
+  background-color: #f4f4f4;
+  color: #1e40af;
+  box-shadow: #1e40af 5px 5px 15px;
+  border: 1px solid #1e40af;
+}
+
+/* 🔍 Compare Button */
+.compare-btn {
+  background-color: #f59e0b;
+}
+.compare-btn:hover {
+  background-color: #ffffff;
+  color: #f59e0b;
+  box-shadow: #ffa200 5px 5px 15px;
+  border: 1px solid #f59e0b;
+}
+
+/* 👁 View Button */
+.view-btn {
+  background-color: #374151;
+}
+.view-btn:hover {
+  background-color: #ffffff;
+  color: #1f2937;
+  box-shadow: #1f2937 5px 5px 15px;
+  border: 1px solid #1f2937;
+}
+
+/* ======================= */
+/* 🔄 Animations */
+/* ======================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes cardFadeUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
